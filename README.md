@@ -19,5 +19,3 @@ Based on your repository history and the specific projects you’ve been buildin
 
 ---
 [![](https://visitcount.itsvg.in/api?id=FlashSpeedie&icon=1&color=1)](https://visitcount.itsvg.in)
-
-<sub>Impact-Site-Verification: 9d17a18e-cd17-46ea-bc7c-cfa386eaa7bf</sub>
